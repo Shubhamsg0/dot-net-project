@@ -1,0 +1,430 @@
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.AssemblyReference.cache
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfoInputs.cache
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfo.cs
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.CoreCompileInputs.cache
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\appsettings.Development.json
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\appsettings.json
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.staticwebassets.endpoints.json
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.exe
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.deps.json
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.runtimeconfig.json
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.pdb
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Azure.Core.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Azure.Identity.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Humanizer.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.CodeDom.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Memory.Data.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\PG DAC KHARGAR\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\scopedcss\bundle\EventProject.Backend.styles.css
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\staticwebassets.development.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventPro.B0FEA339.Up2Date
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.dll
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\refint\EventProject.Backend.dll
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.pdb
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.genruntimeconfig.cache
+D:\PG DAC KHARGAR\EventProject\backend\obj\Debug\net8.0\ref\EventProject.Backend.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\appsettings.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.staticwebassets.endpoints.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.exe
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.deps.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.runtimeconfig.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.pdb
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.AssemblyReference.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfoInputs.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfo.cs
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.CoreCompileInputs.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\scopedcss\bundle\EventProject.Backend.styles.css
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventPro.B0FEA339.Up2Date
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\refint\EventProject.Backend.dll
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.pdb
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.genruntimeconfig.cache
+C:\Users\Niraj\Desktop\Dotnet_project\EventProject\backend\obj\Debug\net8.0\ref\EventProject.Backend.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.exe
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\appsettings.Development.json
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\appsettings.json
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.staticwebassets.endpoints.json
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Azure.Core.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Azure.Identity.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Humanizer.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\Razorpay.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.CodeDom.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Memory.Data.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.AssemblyReference.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfoInputs.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.AssemblyInfo.cs
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.csproj.CoreCompileInputs.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\scopedcss\bundle\EventProject.Backend.styles.css
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\staticwebassets.development.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventPro.B0FEA339.Up2Date
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.dll
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\refint\EventProject.Backend.dll
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.pdb
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.deps.json
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.runtimeconfig.json
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\EventProject.Backend.pdb
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\EventProject.Backend.genruntimeconfig.cache
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\ref\EventProject.Backend.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\MailKit.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\MimeKit.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\final dotnet project\EventProject\EventProject\backend\bin\Debug\net8.0\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\final dotnet project\EventProject\EventProject\backend\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt

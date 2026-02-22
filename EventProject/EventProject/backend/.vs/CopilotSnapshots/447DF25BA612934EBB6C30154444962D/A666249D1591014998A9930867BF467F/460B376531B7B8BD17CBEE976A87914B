@@ -1,0 +1,116 @@
+﻿using System;
+using Microsoft.EntityFrameworkCore.Migrations;
+
+#nullable disable
+
+namespace EventProject.Backend.Migrations
+{
+    /// <inheritdoc />
+    public partial class @int : Migration
+    {
+        /// <inheritdoc />
+        protected override void Up(MigrationBuilder migrationBuilder)
+        {
+            // Use raw SQL with IF NOT EXISTS so applying this migration against an existing
+            // SQLite database will not fail when tables already exist.
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""Events"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Events"" PRIMARY KEY AUTOINCREMENT,
+    ""Title"" TEXT NOT NULL,
+    ""Date"" TEXT NOT NULL,
+    ""Location"" TEXT NOT NULL,
+    ""Description"" TEXT NOT NULL,
+    ""Category"" TEXT NOT NULL,
+    ""OwnerEmail"" TEXT NOT NULL,
+    ""Status"" TEXT NOT NULL
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""Users"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Users"" PRIMARY KEY AUTOINCREMENT,
+    ""Name"" TEXT NOT NULL,
+    ""Email"" TEXT NOT NULL,
+    ""PasswordHash"" TEXT NOT NULL,
+    ""Role"" TEXT NOT NULL
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""Vendors"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Vendors"" PRIMARY KEY AUTOINCREMENT,
+    ""UserId"" INTEGER NOT NULL,
+    ""BusinessName"" TEXT NOT NULL,
+    ""Category"" TEXT NOT NULL,
+    ""Price"" TEXT NOT NULL,
+    ""Rating"" REAL NOT NULL,
+    ""ImageUrl"" TEXT NOT NULL,
+    FOREIGN KEY(""UserId"") REFERENCES ""Users""(""Id"") ON DELETE CASCADE
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""Messages"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Messages"" PRIMARY KEY AUTOINCREMENT,
+    ""SenderId"" INTEGER NOT NULL,
+    ""ReceiverId"" INTEGER NOT NULL,
+    ""Content"" TEXT NOT NULL,
+    ""Timestamp"" TEXT NOT NULL
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""EventApplications"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_EventApplications"" PRIMARY KEY AUTOINCREMENT,
+    ""EventId"" INTEGER NOT NULL,
+    ""VendorId"" INTEGER NOT NULL,
+    ""VendorName"" TEXT NOT NULL,
+    ""VendorEmail"" TEXT NOT NULL,
+    ""Status"" TEXT NOT NULL,
+    ""AppliedDate"" TEXT NOT NULL,
+    FOREIGN KEY(""EventId"") REFERENCES ""Events""(""Id"") ON DELETE CASCADE
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""VendorPortfolioImages"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_VendorPortfolioImages"" PRIMARY KEY AUTOINCREMENT,
+    ""VendorProfileId"" INTEGER NOT NULL,
+    ""ImageUrl"" TEXT NOT NULL,
+    FOREIGN KEY(""VendorProfileId"") REFERENCES ""Vendors""(""Id"") ON DELETE CASCADE
+);");
+
+            migrationBuilder.Sql(@"CREATE TABLE IF NOT EXISTS ""Bookings"" (
+    ""Id"" INTEGER NOT NULL CONSTRAINT ""PK_Bookings"" PRIMARY KEY AUTOINCREMENT,
+    ""CustomerEmail"" TEXT NOT NULL,
+    ""CustomerName"" TEXT NOT NULL,
+    ""VendorId"" INTEGER NOT NULL,
+    ""ServiceName"" TEXT NOT NULL,
+    ""Price"" TEXT NOT NULL,
+    ""Date"" TEXT NOT NULL,
+    ""Status"" TEXT NOT NULL,
+    FOREIGN KEY(""VendorId"") REFERENCES ""Vendors""(""Id"") ON DELETE CASCADE
+);");
+
+            // Indexes
+            migrationBuilder.Sql(@"CREATE INDEX IF NOT EXISTS ""IX_Bookings_VendorId"" ON ""Bookings""(""VendorId"");");
+            migrationBuilder.Sql(@"CREATE INDEX IF NOT EXISTS ""IX_EventApplications_EventId"" ON ""EventApplications""(""EventId"");");
+            migrationBuilder.Sql(@"CREATE INDEX IF NOT EXISTS ""IX_VendorPortfolioImages_VendorProfileId"" ON ""VendorPortfolioImages""(""VendorProfileId"");");
+            migrationBuilder.Sql(@"CREATE INDEX IF NOT EXISTS ""IX_Vendors_UserId"" ON ""Vendors""(""UserId"");");
+        }
+
+        /// <inheritdoc />
+        protected override void Down(MigrationBuilder migrationBuilder)
+        {
+            migrationBuilder.DropTable(
+                name: "Bookings");
+
+            migrationBuilder.DropTable(
+                name: "EventApplications");
+
+            migrationBuilder.DropTable(
+                name: "Messages");
+
+            migrationBuilder.DropTable(
+                name: "VendorPortfolioImages");
+
+            migrationBuilder.DropTable(
+                name: "Events");
+
+            migrationBuilder.DropTable(
+                name: "Vendors");
+
+            migrationBuilder.DropTable(
+                name: "Users");
+        }
+    }
+}
